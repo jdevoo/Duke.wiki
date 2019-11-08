@@ -1,4 +1,4 @@
-Here we use about [conference presenters at semantic web conferences](http://data.semanticweb.org/). This data is carefully produced from the conference proceedings of each conference, but still contains duplicate authors. We therefore use Duke in [[DeduplicationMode]] to identify duplicates.
+Here we look into [conference presenters at semantic web conferences](http://data.semanticweb.org/). This data is carefully produced from the conference proceedings of each conference, but still contains duplicate authors. We therefore use Duke in [[DeduplicationMode]] to identify duplicates.
 
 # The configuration
 

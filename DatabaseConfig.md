@@ -1,6 +1,6 @@
 To find duplicates of a record Duke cannot compare that record with all other records, because record comparisons are slow, and this would have O(n2) performance. Instead, Duke uses the Database interface, where all records are indexed. When looking for duplicates of a record, Duke calls findCandidateMatches(record) on the database, and gets back a list of potential matches, which are then compared in detail. How the candidates are found depends on the specific Database implementation used.
 
-By default Duke uses an in-memory LuceneDatabase (see below), but you can override this and configure the database yourself by including the following in the [XMLConfig](https://github.com/larsga/Duke/wiki/XMLConfig):
+By default Duke uses an in-memory LuceneDatabase (see below), but you can override this and configure the database yourself by including the following in the [[XMLConfig]]:
 ```
   <database class="no.priv.garshol.duke.databases.WhateverDatabase">
     <param name="..." value="..."/>

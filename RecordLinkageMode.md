@@ -2,6 +2,6 @@ In record linkage mode, Duke takes two sets of records, and for each record in o
 
 In record linkage mode, Duke will not attempt to find duplicates within each set. For that you want [[DeduplicationMode]].
 
-In the [[XMLConfig]], set up record linkage mode by separating your [[Datasources]] into two ```<group>``` elements.
+In the [[XMLConfig]], set up record linkage mode by separating your [[DataSources]] into two ```<group>``` elements.
 
 When [[UsingTheAPI]], call the ```Processor.link``` method. 
